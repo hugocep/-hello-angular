@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070711" />
+  <title>Hugo · Desarrollador de Software a Medida | Webs, Apps y Sistemas</title>
+  <meta name="description" content="Desarrollador full-stack. Diseño y construyo webs, aplicaciones y sistemas rápidos, escalables y que venden. Resultados, no excusas." />
+  <meta property="og:title" content="Hugo · Desarrollador de Software a Medida" />
+  <meta property="og:description" content="Convierto ideas en productos digitales que funcionan, escalan y generan dinero." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fondo animado -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+  <canvas id="constellation" aria-hidden="true"></canvas>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">Hugo<span class="dot">.</span>dev</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#stack">Stack</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#precios">Precios</a>
+      <a href="#contacto" class="nav-cta">Hablemos</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner reveal">
+        <div class="badge">
+          <span class="pulse"></span> Disponible para nuevos proyectos
+        </div>
+        <h1 class="hero-title">
+          Convierto ideas en
+          <span class="gradient-text">software que vende</span>
+          <span class="typed-wrap">y en <span id="typed" class="typed"></span><span class="caret">|</span></span>
+        </h1>
+        <p class="hero-sub">
+          Desarrollador full-stack. Diseño, programo y lanzo productos digitales
+          <strong>rápidos, escalables y obsesivamente bien hechos</strong>.
+          Sin plantillas genéricas. Sin excusas. Solo resultados.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">
+            Empieza tu proyecto <span class="arrow">→</span>
+          </a>
+          <a href="#proyectos" class="btn btn-ghost">Ver trabajos</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="num" data-count="120">0</span><span class="plus">+</span><small>Proyectos entregados</small></div>
+          <div class="stat"><span class="num" data-count="8">0</span><span class="plus">+</span><small>Años programando</small></div>
+          <div class="stat"><span class="num" data-count="99">0</span><span class="plus">%</span><small>Clientes que repiten</small></div>
+        </div>
+      </div>
+
+      <!-- Tarjeta de código flotante -->
+      <div class="code-card reveal" data-tilt>
+        <div class="code-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-file">solucion.ts</span>
+        </div>
+        <pre class="code-body"><code><span class="c-key">class</span> <span class="c-cls">TuNegocio</span> {
+  <span class="c-fn">resolver</span>(problema: <span class="c-cls">Reto</span>): <span class="c-cls">Resultado</span> {
+    <span class="c-key">const</span> solucion = <span class="c-key">new</span> <span class="c-cls">Hugo</span>()
+      .<span class="c-fn">analizar</span>(problema)
+      .<span class="c-fn">diseñar</span>({ ux: <span class="c-str">'premium'</span> })
+      .<span class="c-fn">construir</span>({ limpio: <span class="c-lit">true</span> })
+      .<span class="c-fn">lanzar</span>();
+
+    <span class="c-key">return</span> solucion.<span class="c-fn">escalar</span>(); <span class="c-com">// 🚀</span>
+  }
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-section" aria-label="Tecnologías">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>TypeScript</span><span>·</span><span>Angular</span><span>·</span><span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span><span>Next.js</span><span>·</span><span>Python</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span><span>Docker</span><span>·</span><span>AWS</span><span>·</span>
+          <span>GraphQL</span><span>·</span><span>Tailwind</span><span>·</span><span>Figma</span><span>·</span>
+          <span>TypeScript</span><span>·</span><span>Angular</span><span>·</span><span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span><span>Next.js</span><span>·</span><span>Python</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span><span>Docker</span><span>·</span><span>AWS</span><span>·</span>
+          <span>GraphQL</span><span>·</span><span>Tailwind</span><span>·</span><span>Figma</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
+      <div class="section-head reveal">
+        <span class="kicker">Servicios</span>
+        <h2>Lo que construyo para ti</h2>
+        <p>Desde una landing que convierte hasta una plataforma completa. Cada línea de código con propósito.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">🌐</div>
+          <h3>Webs &amp; Landing Pages</h3>
+          <p>Sitios ultrarrápidos, optimizados para SEO y diseñados para convertir visitantes en clientes.</p>
+          <ul class="card-list">
+            <li>Diseño responsive premium</li>
+            <li>Velocidad &amp; SEO técnico</li>
+            <li>Animaciones que enamoran</li>
+          </ul>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">📱</div>
+          <h3>Aplicaciones Web</h3>
+          <p>SPAs y dashboards complejos con Angular/React. Tiempo real, autenticación, lo que necesites.</p>
+          <ul class="card-list">
+            <li>Arquitectura escalable</li>
+            <li>Dashboards &amp; paneles</li>
+            <li>Integraciones &amp; APIs</li>
+          </ul>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">⚙️</div>
+          <h3>Backend &amp; APIs</h3>
+          <p>APIs robustas, bases de datos bien diseñadas e infraestructura que aguanta el crecimiento.</p>
+          <ul class="card-list">
+            <li>REST &amp; GraphQL</li>
+            <li>Bases de datos optimizadas</li>
+            <li>Despliegue en la nube</li>
+          </ul>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">🛒</div>
+          <h3>E-commerce</h3>
+          <p>Tiendas online completas con pagos, inventario y todo lo necesario para vender desde el día uno.</p>
+          <ul class="card-list">
+            <li>Pasarelas de pago</li>
+            <li>Gestión de productos</li>
+            <li>Optimizado para conversión</li>
+          </ul>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">🤖</div>
+          <h3>Automatización &amp; IA</h3>
+          <p>Integra inteligencia artificial y automatiza procesos para ahorrar tiempo y dinero real.</p>
+          <ul class="card-list">
+            <li>Chatbots &amp; asistentes IA</li>
+            <li>Automatización de tareas</li>
+            <li>Integraciones con LLMs</li>
+          </ul>
+        </article>
+        <article class="card reveal" data-tilt>
+          <div class="card-icon">🚀</div>
+          <h3>Consultoría &amp; Rescate</h3>
+          <p>¿Proyecto atascado o código heredado? Lo audito, lo arreglo y lo dejo listo para escalar.</p>
+          <ul class="card-list">
+            <li>Auditoría de código</li>
+            <li>Refactorización</li>
+            <li>Mentoría técnica</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section" id="proceso">
+      <div class="section-head reveal">
+        <span class="kicker">Proceso</span>
+        <h2>Cómo trabajamos juntos</h2>
+        <p>Transparente, ágil y sin sorpresas. Sabes en qué punto estamos en cada momento.</p>
+      </div>
+      <div class="timeline">
+        <div class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Descubrimiento</h3>
+          <p>Entiendo tu negocio, tus objetivos y tu público. Definimos el alcance real del proyecto.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">02</span>
+          <h3>Diseño &amp; Plan</h3>
+          <p>Prototipo, arquitectura y hoja de ruta. Apruebas antes de escribir una sola línea de código.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">03</span>
+          <h3>Desarrollo</h3>
+          <p>Construyo en sprints con entregas frecuentes. Ves avances reales cada semana.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">04</span>
+          <h3>Lanzamiento &amp; Soporte</h3>
+          <p>Despliegue, pruebas y optimización. Y sigo ahí cuando me necesites después.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <span class="kicker">Stack</span>
+        <h2>Herramientas que domino</h2>
+        <p>Las tecnologías correctas para cada problema. Modernas, probadas y mantenibles.</p>
+      </div>
+      <div class="stack-grid">
+        <div class="pill reveal">TypeScript</div>
+        <div class="pill reveal">Angular</div>
+        <div class="pill reveal">React</div>
+        <div class="pill reveal">Next.js</div>
+        <div class="pill reveal">Node.js</div>
+        <div class="pill reveal">NestJS</div>
+        <div class="pill reveal">Python</div>
+        <div class="pill reveal">PostgreSQL</div>
+        <div class="pill reveal">MongoDB</div>
+        <div class="pill reveal">GraphQL</div>
+        <div class="pill reveal">Docker</div>
+        <div class="pill reveal">AWS</div>
+        <div class="pill reveal">Tailwind CSS</div>
+        <div class="pill reveal">Figma</div>
+        <div class="pill reveal">Git</div>
+        <div class="pill reveal">CI/CD</div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="section-head reveal">
+        <span class="kicker">Proyectos</span>
+        <h2>Trabajos seleccionados</h2>
+        <p>Una muestra de lo que se puede lograr. Tu proyecto podría ser el próximo aquí.</p>
+      </div>
+      <div class="projects">
+        <article class="project reveal" data-tilt>
+          <div class="project-thumb t1"><span>SaaS</span></div>
+          <div class="project-body">
+            <h3>Plataforma SaaS de Analítica</h3>
+            <p>Dashboard en tiempo real con miles de usuarios concurrentes. Angular + Node + WebSockets.</p>
+            <div class="tags"><span>Angular</span><span>Node.js</span><span>WebSockets</span></div>
+          </div>
+        </article>
+        <article class="project reveal" data-tilt>
+          <div class="project-thumb t2"><span>Shop</span></div>
+          <div class="project-body">
+            <h3>E-commerce de Moda</h3>
+            <p>Tienda online con +40% de conversión tras el rediseño. Pagos, inventario y panel admin.</p>
+            <div class="tags"><span>Next.js</span><span>Stripe</span><span>PostgreSQL</span></div>
+          </div>
+        </article>
+        <article class="project reveal" data-tilt>
+          <div class="project-thumb t3"><span>AI</span></div>
+          <div class="project-body">
+            <h3>Asistente IA para Soporte</h3>
+            <p>Chatbot que resuelve el 70% de las consultas y libera al equipo humano. Integración con LLM.</p>
+            <div class="tags"><span>Python</span><span>LLM</span><span>React</span></div>
+          </div>
+        </article>
+        <article class="project reveal" data-tilt>
+          <div class="project-thumb t4"><span>App</span></div>
+          <div class="project-body">
+            <h3>App de Gestión Logística</h3>
+            <p>Sistema interno que redujo errores de inventario en un 85%. Tiempo real y reportes.</p>
+            <div class="tags"><span>Angular</span><span>NestJS</span><span>Docker</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section" id="testimonios">
+      <div class="section-head reveal">
+        <span class="kicker">Testimonios</span>
+        <h2>Lo que dicen mis clientes</h2>
+        <p>La mejor publicidad es un cliente contento. Aquí tienes algunos.</p>
+      </div>
+      <div class="testimonials">
+        <blockquote class="quote reveal">
+          <p>"Hugo entendió en una reunión lo que otros no captaron en meses. Entregó antes de tiempo y el resultado superó lo que imaginábamos."</p>
+          <footer><span class="avatar">M</span><span><strong>María L.</strong><br><small>CEO, Startup Fintech</small></span></footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>"Profesional de otro nivel. Código limpio, comunicación clara y cero drama. Volveremos a trabajar con él sin dudarlo."</p>
+          <footer><span class="avatar">C</span><span><strong>Carlos R.</strong><br><small>Director de Producto</small></span></footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>"Rescató un proyecto que estaba a punto de morir. Lo arregló, lo optimizó y ahora vuela. Vale cada peso."</p>
+          <footer><span class="avatar">A</span><span><strong>Ana G.</strong><br><small>Fundadora, E-commerce</small></span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section class="section" id="precios">
+      <div class="section-head reveal">
+        <span class="kicker">Precios</span>
+        <h2>Planes claros, sin letra chica</h2>
+        <p>Elige el punto de partida. Todo se adapta a lo que tu proyecto realmente necesita.</p>
+      </div>
+      <div class="pricing">
+        <article class="plan reveal">
+          <h3>Landing</h3>
+          <p class="plan-desc">Ideal para presentar tu marca o producto.</p>
+          <div class="price"><span class="from">desde</span><span class="amount">$8,000</span><span class="cur">MXN</span></div>
+          <ul>
+            <li>✓ Diseño a medida</li>
+            <li>✓ 100% responsive</li>
+            <li>✓ Optimización SEO</li>
+            <li>✓ Formulario de contacto</li>
+            <li>✓ Entrega en 1-2 semanas</li>
+          </ul>
+          <a href="#contacto" class="btn btn-ghost full">Empezar</a>
+        </article>
+        <article class="plan featured reveal">
+          <div class="plan-badge">Más popular</div>
+          <h3>Web App</h3>
+          <p class="plan-desc">Para negocios que necesitan funcionalidad real.</p>
+          <div class="price"><span class="from">desde</span><span class="amount">$30,000</span><span class="cur">MXN</span></div>
+          <ul>
+            <li>✓ Todo lo de Landing</li>
+            <li>✓ Panel de administración</li>
+            <li>✓ Autenticación de usuarios</li>
+            <li>✓ Base de datos &amp; API</li>
+            <li>✓ Integraciones a medida</li>
+            <li>✓ Soporte 30 días</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary full">Empezar</a>
+        </article>
+        <article class="plan reveal">
+          <h3>A medida</h3>
+          <p class="plan-desc">Proyectos grandes y soluciones complejas.</p>
+          <div class="price"><span class="from">desde</span><span class="amount">Hablemos</span></div>
+          <ul>
+            <li>✓ Arquitectura completa</li>
+            <li>✓ Equipo &amp; coordinación</li>
+            <li>✓ Escalabilidad garantizada</li>
+            <li>✓ IA &amp; automatización</li>
+            <li>✓ Soporte continuo</li>
+          </ul>
+          <a href="#contacto" class="btn btn-ghost full">Cotizar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>¿Cuánto tarda un proyecto?</summary>
+          <p>Depende del alcance. Una landing puede estar lista en 1-2 semanas; una aplicación completa entre 4 y 12 semanas. Te doy un plazo realista desde el inicio.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Trabajas con clientes de otros países?</summary>
+          <p>Sí. Trabajo en remoto con clientes de toda Latinoamérica, España y EE.UU. La distancia no es problema.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Qué pasa si necesito cambios después de entregar?</summary>
+          <p>Todos los planes incluyen soporte. Después puedo ofrecerte un plan de mantenimiento o trabajar por horas según lo que necesites.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Cómo son los pagos?</summary>
+          <p>Normalmente 50% al inicio y 50% a la entrega. En proyectos grandes lo dividimos por hitos. Transparente y sin sorpresas.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿El código es mío?</summary>
+          <p>Totalmente. Al finalizar y liquidar el proyecto, todo el código y los activos son 100% tuyos.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA / CONTACTO -->
+    <section class="section contact" id="contacto">
+      <div class="contact-card reveal">
+        <span class="kicker">Contacto</span>
+        <h2>¿Tienes una idea? <span class="gradient-text">Hagámosla real.</span></h2>
+        <p>Cuéntame qué necesitas y te respondo en menos de 24 horas. La primera llamada es gratis y sin compromiso.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" required placeholder=" " />
+            <label for="name">Tu nombre</label>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" required placeholder=" " />
+            <label for="email">Tu email</label>
+          </div>
+          <div class="field full">
+            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+            <label for="message">Cuéntame sobre tu proyecto</label>
+          </div>
+          <button type="submit" class="btn btn-primary full">Enviar mensaje <span class="arrow">→</span></button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+        <div class="contact-direct">
+          <a href="mailto:hola@hugo.dev">✉️ hola@hugo.dev</a>
+          <a href="https://wa.me/520000000000" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a href="https://github.com/hugocep" target="_blank" rel="noopener">⌨️ GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Hugo<span class="dot">.</span>dev</span>
+      </span>
+      <p>Desarrollador de software a medida. Construyendo el futuro, una línea de código a la vez.</p>
+      <small>© <span id="year"></span> Hugo. Hecho con código y demasiado café. ☕</small>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
